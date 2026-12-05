@@ -25,6 +25,9 @@ redirect_from:
 <span style="font-size:20px;">News!</span>
 ======
 <span style=" text-align: justify;"> 
+
+  * [CRC-P Round 19 - 2026] -- I have successfully secured, as Lead CI, a Cooperative Research Centres Project (CRC-P) grant titled “Agentic AI for Hospital Workflow Automation: Admission to Discharge”, under one of Australia's most competitive and prestigious industry–research funding schemes.
+  * [Nov 26] -- I am honoured to receive the prestigious IEEE Technical Committee on Scalable Computing (TCSC) Award for Excellence in Early Career Research. 
   * [NeurIPS'26] - <span style="font-style: italix;">"Who Watches the Watchers? Semantically-Constrained Reinforcement Learning for Red-Teaming Provenance Intrusion Detectors" [Dec 26] </span>   
   * [Apr 26] I am invited to serve as a TPC member for CIKM'26
   * [Apr 26] I was awarded the FHEA (Advanced Higher Education) Fellowship
