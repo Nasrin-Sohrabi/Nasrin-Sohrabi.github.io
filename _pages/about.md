@@ -10,9 +10,9 @@ redirect_from:
 <span style="text-align: justify;"></span>
 
   * <strong>Academic Career</strong>
-  <ul style="text-align: justify;"> I am currently a Lecturer (Assistant Professor) at <a href="https://www.deakin.edu.au/">Deakin University</a>, School of Information Technologies, Burwood, Melbourne. Before that, I was postdoctoral research fellow at RMIT University, Melbourne. I completed my Ph.D. in Computer Science at RMIT University under the supervsion of Professor Zahir Tari. Prior to that, I earned a Bachelor's degree in Computer Engineering (Software) and an Honours degree in Computer Science. My research spans systems security, reliability, and scalability, with recent work focusing on anomaly detection and blockchain forensics. [See my research focus <a href="https://nasrin-sohrabi.github.io/research/"> here</a>].</ul> 
+  <ul style="text-align: justify;"> I am currently a Senior Lecturer (Assistant Professor) at <a href="https://www.deakin.edu.au/">Deakin University</a>, School of Information Technologies, Burwood, Melbourne. Before that, I was postdoctoral research fellow at RMIT University, Melbourne. I completed my Ph.D. in Computer Science at RMIT University under the supervsion of<a href="https://scholar.google.com/citations?user=Pz9Z7C0AAAAJ&hl=en"> Professor Zahir Tari </a>. Prior to that, I earned a Bachelor's degree in Computer Engineering (Software) and an Honours degree in Computer Science. My research spans systems security, reliability, and scalability, with recent work focusing on anomaly detection and blockchain forensics. [See my research focus <a href="https://nasrin-sohrabi.github.io/research/"> here</a>].</ul> 
    
-  <ul style="text-align: justify; color: green"> I am always looking for self-motivated PhD students who possess a strong background in system security, distributed computing, and machine learning. Please email me your CV, transcript, research statement (no more than 200 words), and english test score. </ul>
+  <ul style="text-align: justify; color: green"> I am always looking for highly motivated PhD candidates with a strong background in one or more of the following areas: systems security, distributed computing, distributed AI agents, agentic AI, and machine learning. Interested candidates are encouraged to email me their CV, academic transcripts, a brief research statement (maximum 200 words), and English language proficiency test results. </ul>
 
   * <strong>Industry Career</strong>
   <ul style="text-align: justify;"> I also have a decade of industry experience as a Senior Software Engineer in both local and international companies, where I developing secure, scalable, and high-performance products in the digital payments domain. My work spanned transaction processing systems and advanced fraud-detection capabilities, including credit card fraud prevention using serverless inference models at the core of leading digital payment platforms.</ul>
@@ -25,6 +25,8 @@ redirect_from:
 <span style="font-size:20px;">News!</span>
 ======
 <span style=" text-align: justify;"> 
+  
+  * [ICLR'27] - <span style="font-style: italix;"> "Safety through Deterrence: Oversight of Colluding Multi-Provider Agents" [Apr 27]</span>  
 
   * [CRC-P Round 19 - 2026] -- I have successfully secured, as Lead CI, a Cooperative Research Centres Project (CRC-P) grant titled “Agentic AI for Hospital Workflow Automation: Admission to Discharge”, under one of Australia's most competitive and prestigious industry–research funding schemes.
   * [Nov 26] -- I am honoured to receive the prestigious IEEE Technical Committee on Scalable Computing (TCSC) Award for Excellence in Early Career Research. 
