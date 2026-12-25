@@ -10,8 +10,8 @@ redirect_from:
 <span style="text-align: justify;"></span>
 
   <strong>Academic Career</strong>
-  <p style="text-align: justify;">I am currently a Senior Lecturer at <a href="https://www.deakin.edu.au/">Deakin University</a>, School of Information Technology, Burwood, Melbourne. Before that, I was a postdoctoral research fellow at RMIT University, Melbourne. I completed my Ph.D. in Computer Science at RMIT University under the supervision of <a href="https://scholar.google.com/citations?user=Pz9Z7C0AAAAJ&hl=en">Professor Zahir Tari</a>. Prior to that, I earned a Bachelor's degree in Computer Engineering (Software) and an Honours degree in Computer Science.</p>
-  
+ <p>I am a Senior Lecturer at <a href="https://www.deakin.edu.au/">Deakin University</a>, School of Information Technology, Burwood, Melbourne, and the recipient of an <strong>ARC Discovery Early Career Researcher Award (DECRA)</strong>. Before that, I was a postdoctoral research fellow at RMIT University, Melbourne. I completed my Ph.D. in Computer Science at RMIT University under the supervision of <a href="https://scholar.google.com/citations?user=Pz9Z7C0AAAAJ&hl=en">Professor Zahir Tari</a>. Prior to that, I earned a Bachelor's degree in Computer Engineering (Software) and an Honours degree in Computer Science.</p>
+ 
   <p style="text-align: justify;">My research focuses on the security, resilience, and scalability of distributed and intelligent systems. My established research expertise lies in distributed systems, anomaly detection, and concept drift, with my more recent work extending to distributed AI and multi-agent systems. Learn more about my research<a href="https://nasrin-sohrabi.github.io/research/">here</a>.</p>
 
   <p style="text-align: justify; color: green"> I am always looking for highly motivated PhD candidates with a strong background in one or more of the following areas: distributed systems, systems security, multi-agent systems and machine learning. Interested candidates are encouraged to email me their CV, academic transcripts, a brief research statement (maximum 200 words) and English language proficiency test results.</p>
@@ -29,7 +29,9 @@ redirect_from:
 <span style="font-size:20px;">News!</span>
 ======
 <span style=" text-align: justify;"> 
-  
+
+  * [ARC DECRA - Dec 2026]: I have been awarded an <strong>ARC Discovery Early Career Researcher Award (DECRA)</strong> for my project, "Trust-Aware Detection for Streaming Systems under Adaptive Adversaries". 
+
   * [ICLR'27] - <span style="font-style: italix;"> "Safety through Deterrence: Oversight of Colluding Multi-Provider Agents" [Apr 27]</span>  
 
   * [CRC-P Round 19 - 2026] -- I have successfully secured, as Lead CI, a Cooperative Research Centres Project (CRC-P) grant titled “Agentic AI for Hospital Workflow Automation: Admission to Discharge”, under one of Australia's most competitive and prestigious industry–research funding schemes.
