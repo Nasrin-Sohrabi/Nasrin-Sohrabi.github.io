@@ -14,12 +14,12 @@ redirect_from:
   
   <p style="text-align: justify;">My research focuses on the security, resilience, and scalability of distributed and intelligent systems. My established research expertise lies in distributed systems, anomaly detection, and concept drift, with my more recent work extending to distributed AI and multi-agent systems. Learn more about my research<a href="https://nasrin-sohrabi.github.io/research/">here</a>.</p>
 
-  <p style="color: green;" style="text-align: justify;"> I am always looking for highly motivated PhD candidates with a strong background in one or more of the following areas: distributed systems, systems security, multi-agent systems and machine learning. Interested candidates are encouraged to email me their CV, academic transcripts, a brief research statement (maximum 200 words) and English language proficiency test results.</p>
+  <p style="text-align: justify; color: green"> I am always looking for highly motivated PhD candidates with a strong background in one or more of the following areas: distributed systems, systems security, multi-agent systems and machine learning. Interested candidates are encouraged to email me their CV, academic transcripts, a brief research statement (maximum 200 words) and English language proficiency test results.</p>
   
   <!-- <ul style="text-align: justify; color: green"> I am always looking for highly motivated PhD candidates with a strong background in one or more of the following areas: systems security, distributed computing, distributed AI agents, agentic AI, and machine learning. Interested candidates are encouraged to email me their CV, academic transcripts, a brief research statement (maximum 200 words), and English language proficiency test results. </ul> -->
 
  <strong>Industry Career</strong>
-  <ul style="text-align: justify;"> I also have a decade of industry experience as a Senior Software Engineer in both local and international companies, where I developing secure, scalable, and high-performance products in the digital payments domain. My work spanned transaction processing systems and advanced fraud-detection capabilities, including credit card fraud prevention using serverless inference models at the core of leading digital payment platforms.</ul>
+  <p style="text-align: justify;"> I also have a decade of industry experience as a Senior Software Engineer in both local and international companies, where I developing secure, scalable, and high-performance products in the digital payments domain. My work spanned transaction processing systems and advanced fraud-detection capabilities, including credit card fraud prevention using serverless inference models at the core of leading digital payment platforms.</p>
 
   
 <div style="border-left: 4px solid #0f766e; padding: 0.5rem 1rem; margin: 1em 0; text-align: justify;">
