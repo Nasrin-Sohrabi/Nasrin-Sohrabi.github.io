@@ -9,10 +9,14 @@ redirect_from:
 
 <span style="text-align: justify;"></span>
 
-  * <strong>Academic Career</strong>
-  <ul style="text-align: justify;"> I am currently a Senior Lecturer (Assistant Professor) at <a href="https://www.deakin.edu.au/">Deakin University</a>, School of Information Technologies, Burwood, Melbourne. Before that, I was postdoctoral research fellow at RMIT University, Melbourne. I completed my Ph.D. in Computer Science at RMIT University under the supervsion of<a href="https://scholar.google.com/citations?user=Pz9Z7C0AAAAJ&hl=en"> Professor Zahir Tari </a>. Prior to that, I earned a Bachelor's degree in Computer Engineering (Software) and an Honours degree in Computer Science. My research spans systems security, reliability, and scalability, with recent work focusing on anomaly detection and blockchain forensics. [See my research focus <a href="https://nasrin-sohrabi.github.io/research/"> here</a>].</ul> 
-   
-  <ul style="text-align: justify; color: green"> I am always looking for highly motivated PhD candidates with a strong background in one or more of the following areas: systems security, distributed computing, distributed AI agents, agentic AI, and machine learning. Interested candidates are encouraged to email me their CV, academic transcripts, a brief research statement (maximum 200 words), and English language proficiency test results. </ul>
+   <strong>Academic Career</strong>
+    <p>I am currently a Senior Lecturer at <a href="https://www.deakin.edu.au/">Deakin University</a>, School of Information Technology, Burwood, Melbourne. Before that, I was a postdoctoral research fellow at RMIT University, Melbourne. I completed my Ph.D. in Computer Science at RMIT University under the supervision of <a href="https://scholar.google.com/citations?user=Pz9Z7C0AAAAJ&hl=en">Professor Zahir Tari</a>. Prior to that, I earned a Bachelor's degree in Computer Engineering (Software) and an Honours degree in Computer Science.</p>
+    <p>My research spans the security, reliability and scalability of distributed systems, with recent work on distributed AI, multi-agent systems, anomaly detection and concept drift. [See my research focus <a href="https://nasrin-sohrabi.github.io/research/">here</a>.]</p>
+
+    <p style="color: green;">I am always looking for highly motivated PhD candidates with a strong background in one or more of the following areas: distributed systems, systems security, multi-agent systems and machine learning. Interested candidates are encouraged to email me their CV, academic transcripts, a brief research statement (maximum 200 words) and English language proficiency test results.</p>
+  </li>
+
+  <!-- <ul style="text-align: justify; color: green"> I am always looking for highly motivated PhD candidates with a strong background in one or more of the following areas: systems security, distributed computing, distributed AI agents, agentic AI, and machine learning. Interested candidates are encouraged to email me their CV, academic transcripts, a brief research statement (maximum 200 words), and English language proficiency test results. </ul> -->
 
   * <strong>Industry Career</strong>
   <ul style="text-align: justify;"> I also have a decade of industry experience as a Senior Software Engineer in both local and international companies, where I developing secure, scalable, and high-performance products in the digital payments domain. My work spanned transaction processing systems and advanced fraud-detection capabilities, including credit card fraud prevention using serverless inference models at the core of leading digital payment platforms.</ul>
