@@ -63,6 +63,8 @@ footer{border-top:1px solid var(--rule);color:var(--soft);padding-block:28px;fon
    Keep each heading to about 36 characters so it stays on one line. */
 .themes{display:grid;gap:16px}.themes .box{display:flex;flex-direction:column;padding:18px 14px}.themes h3,.themes p{font-size:15px}
 .kw{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:14px}.kw .tag{margin:0;font-size:13px;font-weight:500}
+/* Keyword colours, one per theme: AI (lavender), detection and security (rose), distributed systems (teal) */
+.k-ai .tag,.tag.k-ai{background:#f0edf9;color:#43377a}.k-sec .tag,.tag.k-sec{background:#fbedf0;color:#7a1f3a}.k-dist .tag,.tag.k-dist{background:#e4f2f1;color:#12424d}
 @media(min-width:1016px){.themes{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .grid3,.grid2,.stack{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:640px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
