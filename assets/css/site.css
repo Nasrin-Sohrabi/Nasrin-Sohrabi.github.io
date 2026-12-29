@@ -54,5 +54,20 @@ footer{border-top:1px solid var(--rule);color:var(--soft);padding-block:28px;fon
 .svc h2{font-size:21px;padding-bottom:8px;border-bottom:1px solid var(--rule);margin:40px 0 14px}.svc h2:first-of-type{margin-top:0}
 .svc ul{list-style:square;padding-left:20px}.svc li{padding:4px 0 4px 2px}.svc li::marker{color:var(--head);font-size:.8em}
 
-/* Research page: heading above each list of papers */
-.ev{margin:26px 0 12px}
+/* Section heading with a line under it, and an optional link on the right */
+.hd{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 24px;border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:20px}.hd h2{font-size:21px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* Boxes, used for themes, papers and projects */
+.box{border:1px solid var(--rule);border-radius:8px;padding:18px 20px}.box p{margin:6px 0 0}.box h3{line-height:1.35}.box h3 a{color:inherit;text-decoration-color:var(--link)}
+.grid3,.grid2,.stack{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:640px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:820px){.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}.proj{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px}.cols{columns:2;column-gap:40px}}
+@media(max-width:819px){.half>div+div{margin-top:24px}}
+.half h3{margin-bottom:12px}.half .stack{gap:12px}.half .box{padding:14px 18px}
+.tag{display:inline-block;font-size:13.5px;font-weight:600;line-height:1.5;color:var(--head);background:#eaf2f3;border-radius:4px;padding:2px 8px;margin-bottom:8px}
+.pt{display:block;font-weight:600;line-height:1.45}.pt a{color:var(--ink);text-decoration-color:var(--link)}.pt a:hover,.box h3 a:hover{color:var(--link)}
+.proj>div>p:first-child{margin-top:0}.proj .dots{margin-top:12px}
+/* Publications by year */
+.yrs{display:flex;flex-wrap:wrap;gap:0 14px;font-size:15px}.yrs a{padding:4px 0}
+.yr{font-size:18px;margin:32px 0 4px}.hd+.yr{margin-top:0}
+.cites li{padding:12px 0}.cites li+li{border-top:1px solid var(--rule)}.vn{display:block;font-size:14.5px;font-style:italic}
