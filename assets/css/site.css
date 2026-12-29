@@ -49,3 +49,10 @@ details summary{cursor:pointer;font-weight:600;color:var(--link);padding:12px 0;
 .ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:16px 24px}.ppl strong{display:block;font-weight:600;color:var(--head)}.ppl span{font-size:15px;color:var(--soft)}
 .gr li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:2px 24px;padding:14px 0;border-top:1px solid var(--rule)}.gr li:first-child{border-top:0;padding-top:0}.gr b{font-weight:600;color:var(--link)}@media(max-width:520px){.gr li{grid-template-columns:minmax(0,1fr)}}
 footer{border-top:1px solid var(--rule);color:var(--soft);padding-block:28px;font-size:15px}footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px}footer p{margin:0}
+
+/* Service page lists */
+.svc h2{font-size:21px;padding-bottom:8px;border-bottom:1px solid var(--rule);margin:40px 0 14px}.svc h2:first-of-type{margin-top:0}
+.svc ul{list-style:square;padding-left:20px}.svc li{padding:4px 0 4px 2px}.svc li::marker{color:var(--head);font-size:.8em}
+
+/* Research page: heading above each list of papers */
+.ev{margin:26px 0 12px}
