@@ -34,13 +34,31 @@
 
 <main id="content">
 <div class="ph"><div class="w"><h1>Grants and awards</h1><p>Competitive research funding and recognition.</p></div></div>
+<!-- To add a grant: copy one <li> ... </li> block and edit it. The title links to the matching project on the Projects page. -->
 <section class="sec"><div class="w">
-<div class="two item"><h2>Grants</h2><ul class="gr">
-<li><b>$520K</b><div><h3>Trust-Aware Detection for Streaming Systems under Adaptive Adversaries</h3><span class="soft">ARC DECRA, Sole Chief Investigator</span></div></li>
-<li><b>$4M</b><div><h3>Agentic AI for Hospital Workflow Automation: Admission to Discharge</h3><span class="soft">CRC-P Round 19, 2026, Lead Chief Investigator</span></div></li>
-<li><b>$562,658</b><div><h3>An Intelligent Resilience Framework for Cyber-Physical Systems</h3><span class="soft">ARC Linkage Project, 2025, Chief Investigator</span></div></li>
-<li><b>$3.3M</b><div><h3>Fast and Secure Crypto Payments for E-Commerce Merchants</h3><span class="soft">CRC-P, 2023, Chief Investigator</span></div></li></ul></div>
-<div class="two item"><h2>Awards</h2><ul class="news"><li><span class="d">2026</span><span>IEEE Technical Committee on Scalable Computing (TCSC) Award for Excellence in Early Career Research</span></li><li><span class="d">2020</span><span>Best Performance Award, RMIT</span></li></ul></div>
+<div class="hd"><h2>Grants</h2><a href="../projects/">About these projects</a></div>
+<ul class="grid2">
+<li class="box grant"><div class="top-row"><span class="tag">ARC DECRA, 2027–2030</span><b class="amt">$520K</b></div>
+  <h3><a href="../projects/#decra">Trust-Aware Detection for Streaming Systems under Adaptive Adversaries</a></h3><p class="soft">Sole Chief Investigator</p>
+  <div class="kw"><span class="tag">Anomaly detection</span><span class="tag">Data streams</span><span class="tag">Stream processing</span><span class="tag">Cyber security</span></div></li>
+<li class="box grant"><div class="top-row"><span class="tag">CRC-P Round 19, 2027–2030</span><b class="amt">$4M</b></div>
+  <h3><a href="../projects/#hospital">Agentic AI for Hospital Workflow Automation: Admission to Discharge</a></h3><p class="soft">Lead Chief Investigator</p>
+  <div class="kw"><span class="tag">Agentic AI</span><span class="tag">Distributed AI</span><span class="tag">AI security and safety</span><span class="tag">Reliability</span></div></li>
+<li class="box grant"><div class="top-row"><span class="tag">ARC Linkage Project, 2026–2029</span><b class="amt">$563K</b></div>
+  <h3><a href="../projects/#cps">An Intelligent Resilience Framework for Cyber-Physical Systems</a></h3><p class="soft">Chief Investigator</p>
+  <div class="kw"><span class="tag">Cyber security</span><span class="tag">Resilience</span><span class="tag">Threat modelling</span></div></li>
+<li class="box grant"><div class="top-row"><span class="tag">CRC-P, 2023–2027</span><b class="amt">$3.3M</b></div>
+  <h3><a href="../projects/#payments">Fast and Secure Crypto Payments for E-Commerce Merchants</a></h3><p class="soft">Chief Investigator</p>
+  <div class="kw"><span class="tag">Fraud detection</span><span class="tag">Anomaly detection</span><span class="tag">Cyber security</span></div></li>
+</ul>
+</div></section>
+
+<section class="sec"><div class="w">
+<div class="hd"><h2>Awards</h2></div>
+<ul class="grid2">
+<li class="box"><span class="tag">2026</span><h3>IEEE TCSC Award for Excellence in Early Career Research</h3><p class="soft">IEEE Technical Committee on Scalable Computing</p></li>
+<li class="box"><span class="tag">2020</span><h3>Best Performance Award</h3><p class="soft">RMIT</p></li>
+</ul>
 </div></section>
 </main>
 
@@ -51,7 +69,7 @@
 const b=document.getElementById('menu'),n=document.getElementById('nav');
 b.addEventListener('click',()=>b.setAttribute('aria-expanded',String(n.classList.toggle('open'))));
 // Lets the links work when a page is opened by double-clicking the file
-if(location.protocol==='file:')document.querySelectorAll('a[href$="/"]').forEach(a=>{if(a.protocol==='file:')a.href+='index.html'});
+if(location.protocol==='file:')document.querySelectorAll('a[href]').forEach(a=>{if(a.protocol==='file:')a.href=a.href.replace(/\/(#|$)/,'/index.html$1')});
 }
 </script>
 </body>

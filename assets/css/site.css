@@ -67,11 +67,13 @@ footer{border-top:1px solid var(--rule);color:var(--soft);padding-block:28px;fon
 .grid3,.grid2,.stack{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:640px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:820px){.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}.proj{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px}.cols{columns:2;column-gap:40px}}
-@media(max-width:819px){.half>div+div{margin-top:24px}}
+@media(max-width:819px){.half>div+div{margin-top:24px}.proj>div+div{margin-top:14px}}
 .half h3{margin-bottom:12px}.half .stack{gap:12px}.half .box{padding:14px 18px}
 .tag{display:inline-block;font-size:13.5px;font-weight:600;line-height:1.5;color:var(--head);background:#eaf2f3;border-radius:4px;padding:2px 8px;margin-bottom:8px}
 .pt{display:block;font-weight:600;line-height:1.45}.pt a{color:var(--ink);text-decoration-color:var(--link)}.pt a:hover,.box h3 a:hover{color:var(--link)}
 .proj>div>p:first-child{margin-top:0}.proj .dots{margin-top:12px}
+/* Grant cards */
+.grant{display:flex;flex-direction:column}.top-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;margin-bottom:12px}.top-row .tag{margin:0;white-space:nowrap}.amt{font-size:20px;font-weight:700;line-height:1.2;color:var(--link)}
 /* Publications by year */
 .yrs{display:flex;flex-wrap:wrap;gap:0 14px;font-size:15px}.yrs a{padding:4px 0}
 .yr{font-size:18px;margin:32px 0 4px}.hd+.yr{margin-top:0}
