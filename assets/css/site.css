@@ -60,8 +60,8 @@ footer{border-top:1px solid var(--rule);color:var(--soft);padding-block:28px;fon
 /* Boxes, used for themes, papers and projects */
 .box{border:1px solid var(--rule);border-radius:8px;padding:18px 20px}.box p{margin:6px 0 0}.box h3{line-height:1.35}.box h3 a{color:inherit;text-decoration-color:var(--link)}
 /* Research theme boxes (home and Research pages): three per row on computers, stacked on small screens.
-   Keep each heading to about 36 characters so it stays on one line. */
-.themes{display:grid;gap:16px}.themes .box{display:flex;flex-direction:column;padding:18px 14px}.themes h3,.themes p{font-size:15px}
+   Keep each heading to about 40 characters so it stays on one line. */
+.themes{display:grid;gap:16px}.themes .box{display:flex;flex-direction:column;padding:18px 12px}.themes h3{font-size:14.4px}.themes p{font-size:14.5px}
 .kw{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:14px}.kw .tag{margin:0;font-size:13px;font-weight:500}
 /* Keyword colours, one per theme: AI (lavender), detection and security (rose), distributed systems (teal) */
 .k-ai .tag,.tag.k-ai{background:#f0edf9;color:#43377a}.k-sec .tag,.tag.k-sec{background:#fbedf0;color:#7a1f3a}.k-dist .tag,.tag.k-dist{background:#e4f2f1;color:#12424d}
