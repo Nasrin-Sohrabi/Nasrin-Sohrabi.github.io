@@ -59,6 +59,8 @@ footer{border-top:1px solid var(--rule);color:var(--soft);padding-block:28px;fon
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 /* Boxes, used for themes, papers and projects */
 .box{border:1px solid var(--rule);border-radius:8px;padding:18px 20px}.box p{margin:6px 0 0}.box h3{line-height:1.35}.box h3 a{color:inherit;text-decoration-color:var(--link)}
+/* Research page: full-width theme boxes, so each heading fits on one line */
+.themes{display:grid;gap:16px}.themes .box{padding:22px 26px}.themes h3{font-size:19px}
 .grid3,.grid2,.stack{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:640px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:820px){.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}.proj{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px}.cols{columns:2;column-gap:40px}}
