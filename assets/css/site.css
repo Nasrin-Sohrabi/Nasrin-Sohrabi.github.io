@@ -5,7 +5,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-weight:600;line-height:1.25;color:var(--head);margin:0;text-wrap:balance}
 h1{font-size:28px}h2{font-size:19px;line-height:1.35}h3{font-size:16px;line-height:1.6}
-p{margin:0 0 1em}.two>div>:last-child{margin-bottom:0}a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+p{margin:0 0 1em}.two>div>:last-child,.one>div>:last-child{margin-bottom:0}a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid #d9809a;outline-offset:3px}
 ul{margin:0;padding:0;list-style:none}img{max-width:100%;display:block}
 .w{width:min(1040px,100% - 2*max(4vw,18px));margin-inline:auto}
@@ -59,8 +59,11 @@ footer{border-top:1px solid var(--rule);color:var(--soft);padding-block:28px;fon
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 /* Boxes, used for themes, papers and projects */
 .box{border:1px solid var(--rule);border-radius:8px;padding:18px 20px}.box p{margin:6px 0 0}.box h3{line-height:1.35}.box h3 a{color:inherit;text-decoration-color:var(--link)}
-/* Research page: full-width theme boxes, so each heading fits on one line */
-.themes{display:grid;gap:16px}.themes .box{padding:22px 26px}.themes h3{font-size:19px}
+/* Research theme boxes (home and Research pages): three per row on computers, stacked on small screens.
+   Keep each heading to about 36 characters so it stays on one line. */
+.themes{display:grid;gap:16px}.themes .box{display:flex;flex-direction:column;padding:18px 14px}.themes h3,.themes p{font-size:15px}
+.kw{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:14px}.kw .tag{margin:0;font-size:13px;font-weight:500}
+@media(min-width:1016px){.themes{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .grid3,.grid2,.stack{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:640px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:820px){.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}.proj{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px}.cols{columns:2;column-gap:40px}}

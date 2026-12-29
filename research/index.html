@@ -33,20 +33,23 @@
 </nav></div></header>
 
 <main id="content">
-<div class="ph"><div class="w"><h1>Research</h1><p>Three connected themes: how intelligent systems work together, how they stay secure, and how they keep running.</p></div></div>
+<div class="ph"><div class="w"><h1>Research</h1><p>Three connected themes: how intelligent systems work together safely, how threats are detected as they change, and how distributed systems keep running.</p></div></div>
 <section class="sec"><div class="w">
 <h2 class="sr">Research themes</h2>
 <ul class="themes">
-<li class="box"><h3><a href="#distributed-ai">Distributed AI and multi-agent systems</a></h3><p>Making intelligent systems that span many agents, platforms and organisations work together safely, reliably and predictably, including agentic AI for hospital workflows.</p></li>
-<li class="box"><h3><a href="#security">Systems security and adaptive anomaly detection</a></h3><p>Keeping detection reliable in streaming, decentralised and cloud/edge systems as data evolves and adversaries adapt, including identifying scams and fraud in blockchain transactions.</p></li>
-<li class="box"><h3><a href="#reliability">Reliability and performance of distributed systems</a></h3><p>Keeping stream-processing systems and consensus protocols scalable, fast and dependable in the presence of faults and adversarial threats.</p></li>
+<li class="box"><h3><a href="#distributed-ai">Distributed AI &amp; multi-agent systems</a></h3><p>Making AI that spans many agents, platforms and organisations work together safely, securely and predictably.</p>
+  <div class="kw"><span class="tag">AI security and safety</span><span class="tag">Agentic AI</span><span class="tag">Federated learning</span></div></li>
+<li class="box"><h3><a href="#security">Anomaly detection &amp; cyber security</a></h3><p>Keeping detection reliable as data evolves and adversaries adapt, from streaming and cloud/edge systems to scams and fraud in digital payments.</p>
+  <div class="kw"><span class="tag">Data streams</span><span class="tag">Concept drift</span><span class="tag">Intrusion detection</span><span class="tag">Fraud detection</span></div></li>
+<li class="box"><h3><a href="#reliability">Distributed systems</a></h3><p>Keeping large-scale systems fast, scalable and dependable in the presence of faults and adversarial threats.</p>
+  <div class="kw"><span class="tag">Resilience</span><span class="tag">Reliability</span><span class="tag">Scalability</span><span class="tag">Stream processing</span><span class="tag">Fault tolerance</span><span class="tag">Consensus protocols</span><span class="tag">Edge computing</span></div></li>
 </ul>
 </div></section>
 
 <section class="sec" id="distributed-ai"><div class="w">
 <div class="hd"><h2>Distributed AI and multi-agent systems</h2></div>
 <div class="half">
-<div><p>I investigate the reliability, coordination and resilience of distributed AI and multi-agent systems. As intelligent systems increasingly operate across multiple agents, platforms and organisations, ensuring that they work together safely and predictably becomes a fundamental challenge.</p><p>My research brings principles from distributed systems and systems security to the design of intelligent systems that are scalable, dependable and suited to complex, real-world environments. I also apply this work in practice, including agentic AI for hospital workflow automation.</p></div>
+<div><p>I investigate the reliability, coordination and resilience of distributed AI and multi-agent systems. As intelligent systems increasingly operate across multiple agents, platforms and organisations, ensuring that they work together safely and predictably becomes a fundamental challenge.</p><p>My research brings principles from distributed systems and systems security to the design of intelligent systems that are scalable, dependable and suited to complex, real-world environments.</p><p>I investigate how to keep AI systems secure and safe when they are trained and operated across many parties. This includes defending federated learning against data and model poisoning attacks, and protecting models trained through split learning.</p><p>I also study AI safety in multi-agent settings, including the oversight of agents from different providers that may collude.</p></div>
 <div><h3>Selected publications</h3>
 <ul class="stack">
 <li class="box"><span class="tag">ICLR 2027</span>
@@ -54,6 +57,12 @@
 <li class="box"><span class="tag">TDSC 2026</span>
   <span class="pt"><a href="https://ieeexplore.ieee.org/abstract/document/11415691/">Split Learning with Local Epoch Regulation and Time-aware Detection</a></span>
   <span class="au">Yao Zhao, Zahir Tari, <b>Nasrin Sohrabi</b>, Qin Wang, Xiaoyu Xia</span></li>
+<li class="box"><span class="tag">TDSC 2026</span>
+  <span class="pt"><a href="https://doi.org/10.1109/tdsc.2026.3712080">Backdoor-Based Watermarking in Multi-Client Split Learning</a></span>
+  <span class="au">Yao Zhao, Juan Zhao, Zahir Tari, <b>Nasrin Sohrabi</b>, Fu Xiao</span></li>
+<li class="box"><span class="tag">TR 2026</span>
+  <span class="pt"><a href="https://doi.org/10.1109/tr.2026.3696364">FedGDD: Defending Federated Learning Against Targeted Model Poisoning Sybil Attacks Based on Gradient Drift Detection</a></span>
+  <span class="au">Qi Xiong, Hai Dong, <b>Nasrin Sohrabi</b>, Zahir Tari</span></li>
 <li class="box"><span class="tag">TNNLS 2025</span>
   <span class="pt"><a href="https://doi.org/10.1109/tnnls.2025.3601078">DSPFL: A Deep-Layer Sign Sharing Personalized Federated Learning Scheme for Mitigating Poisoning Attacks</a></span>
   <span class="au">Chenhao Xu, <b>Nasrin Sohrabi</b>, Youyang Qu, Hai Dong, Zahir Tari, Xun Yi</span></li>
@@ -61,9 +70,9 @@
 </div></div></section>
 
 <section class="sec" id="security"><div class="w">
-<div class="hd"><h2>Systems security and adaptive anomaly detection</h2></div>
+<div class="hd"><h2>Anomaly detection and cyber security</h2></div>
 <div class="half">
-<div><p>I focus on the security of streaming, decentralised and cloud/edge-based systems, with particular emphasis on adaptive anomaly detection in dynamic and adversarial environments. I investigate how detection mechanisms remain reliable as data streams evolve, concept drift occurs and adversaries adapt.</p><p>Another strand extends to blockchain forensics, where anomaly detection is applied to identify scams, fraud and other illicit activities in transaction networks. By combining adaptive detection with system-level monitoring, I aim to enhance trust and resilience in large-scale, dynamic infrastructures.</p></div>
+<div><p>I focus on the security of streaming, decentralised and cloud/edge-based systems, with particular emphasis on adaptive anomaly detection in dynamic and adversarial environments. I investigate how detection mechanisms remain reliable as data streams evolve, concept drift occurs and adversaries adapt.</p><p>Another strand applies anomaly detection to digital payments, to identify scams, fraud and other illicit activities in transaction networks. By combining adaptive detection with system-level monitoring, I aim to enhance trust and resilience in large-scale, dynamic infrastructures.</p></div>
 <div><h3>Selected publications</h3>
 <ul class="stack">
 <li class="box"><span class="tag">NeurIPS 2026</span>
@@ -82,9 +91,9 @@
 </div></div></section>
 
 <section class="sec" id="reliability"><div class="w">
-<div class="hd"><h2>Reliability and performance of distributed systems</h2></div>
+<div class="hd"><h2>Distributed systems</h2></div>
 <div class="half">
-<div><p>I investigate how distributed systems maintain reliability, scalability and performance in the presence of faults and adversarial threats, across two areas:</p><ul class="dots"><li>Distributed stream-processing systems, including performance modelling for edge environments and fault-tolerance mechanisms that keep analytics consistent and low-latency under failures.</li><li>Consensus protocols for blockchain and distributed environments that balance security, throughput and energy efficiency, while enabling forensic visibility to support fraud and scam detection.</li></ul></div>
+<div><p>I investigate how distributed systems maintain reliability, scalability and performance in the presence of faults and adversarial threats, across two areas:</p><ul class="dots"><li>Distributed stream-processing systems, including performance modelling for edge environments and fault-tolerance mechanisms that keep analytics consistent and low-latency under failures.</li><li>Consensus protocols for distributed environments that balance security, throughput and energy efficiency, while enabling forensic visibility to support fraud and scam detection.</li></ul></div>
 <div><h3>Selected publications</h3>
 <ul class="stack">
 <li class="box"><span class="tag">ICDE 2024</span>
